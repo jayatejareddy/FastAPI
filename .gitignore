@@ -1,0 +1,23 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing
+.pytest_cache/
+
+# Local databases
+*.db
+*.sqlite3
+
+# OS-specific files
+.DS_Store
+
+# JavaScript source maps
+*.js.map
+
+# Environment & secrets
+# Although poetry usually stores venvs elsewhere, this is a good practice
+.venv/
+*.env
